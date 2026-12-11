@@ -77,7 +77,7 @@ Each cheat looks like:
 - Every game file lists the sources its codes were checked against in `sources`. Add the URL when you add codes from a new source. Sources are kept in the data for checking, but the owner chose not to show them on the site, so don't add a sources list back to the game page.
 - Never invent a code, phone number, phrase, requirement or cheat count. If it can't be sourced, leave it out. A game marked `pending` shows `TBC`.
 - New games and new codes need two sources that give the same code. For a code only one source has, leave it out and say so.
-- GTA VI (released 19 November 2026): all 61 cheats are listed, but cheats whose code hasn't been found are marked `tbd`. Fill in a code only when at least two independent sources give the same sequence, and add its URL to `sources`. Keep `incomplete: true` until no `tbd` cheats are left.
+- GTA VI (released 19 November 2026): all 61 codes are filled in, each from at least two independent sources (GTA Base and GamesRadar for all of them, PowerPyx for most). GamesRadar and PC Gamer are both Future plc, so they count as one source between them. Use `tbd` and `incomplete: true` again only if a new cheat is found without a confirmed code.
 - When cheats are added or removed, update `count` in `data/games.json`.
 - Every new game needs its cover, `covers/<slug>.jpg` at 600x800, in the same change. Run `build_pages.py` to write its page and sitemap entry.
 - Stars are saved by effect name (localStorage `ci-stars`), so renaming an effect drops anyone's star on it. Rename only when it's worth it.

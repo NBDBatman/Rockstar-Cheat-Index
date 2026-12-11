@@ -18,7 +18,7 @@ Cheat Index is the opposite. It only lists codes that are built into the games, 
 
 ## What you get
 
-- **Every cheat in 16 games**, including all 61 in GTA VI. GTA VI codes that players haven't found yet are marked TBD and filled in as they're discovered.
+- **Every cheat in 16 games**, including all 61 in GTA VI.
 - **A platform switch on every game.** Codes for PC, PlayStation, Xbox, Switch, PSP, DS, mobile, phone and phrase entry each get their own view, so you only see what works on your machine. The site remembers your platform for the next game.
 - **Button combos drawn as buttons.** PlayStation shows ✕ ○ □ △, Xbox shows A B X Y, Switch shows B A Y X and ZL ZR, and held buttons are called out.
 - **One-tap copy.** Combos copy as readable words ("Hold L1, then R2, Cross…"), and typed codes copy exactly.
@@ -53,7 +53,7 @@ Cheat Index is the opposite. It only lists codes that are built into the games, 
 | Red Dead Redemption | 2010 | Phrase | PC, PS3, PS4, Switch, Xbox 360 | 21 |
 | Grand Theft Auto V | 2013 | Combo, typed, phone | PC, PS3, PS4, PS5, Xbox 360, Xbox One, Xbox Series X/S | 36 |
 | Red Dead Redemption 2 | 2018 | Phrase | PC, PS4, Xbox One | 37 |
-| Grand Theft Auto VI | 2026 | Combo | PS5, Xbox Series X/S | 61 (43 codes TBD) |
+| Grand Theft Auto VI | 2026 | Combo | PS5, Xbox Series X/S | 61 |
 
 A few things to know about consoles:
 
@@ -94,7 +94,7 @@ If you use it, a link back to Cheat Index is appreciated, and so are corrections
 2. **Copy codes exactly from the source**, and add the source URL to that game's `sources` list if it isn't there yet.
 3. **Never guess.** If a code, phone number, phrase or requirement can't be sourced, leave it out.
 4. **Write effects in your own words**, in sentence case and British English.
-5. **GTA VI codes need two independent sources that agree**, since new codes are still being found. Cheats whose code isn't known yet stay marked `"tbd": true` until then.
+5. **Every code needs two independent sources that agree.** A cheat confirmed to exist whose code isn't known yet is marked `"tbd": true` until a second source turns up.
 6. **Every new game needs a cover picture.** A pull request that adds a game must include `covers/<slug>.jpg` at 600x800 (3:4), using the game's official front-of-box art. Pull requests that add a game without one won't be merged. Then run `python3 .github/build_pages.py` to write the game's page and its `sitemap.xml` entry.
 
 ### Editing a game
